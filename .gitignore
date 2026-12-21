@@ -1,0 +1,21 @@
+# OS & editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Frontend build & dependencies
+web/node_modules/
+web/dist/
+*.log
+
+# Python & pipeline caches (rebuildable locally)
+pipeline/cache/
+f1cache/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env

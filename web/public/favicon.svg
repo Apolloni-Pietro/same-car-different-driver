@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Rounded tile background representing the dark dashboard theme -->
+  <rect x="2" y="2" width="116" height="116" rx="26" fill="#14181d" stroke="#2e3844" stroke-width="4" />
+  
+  <!-- Group holding the F1 car, rotated to point upwards and centered -->
+  <g transform="rotate(-90 60 60) translate(4, 35)">
+    <!-- Wheels -->
+    <g fill="#22272e" stroke="#3a444f" stroke-width="1.5">
+      <rect x="18" y="2"  width="16" height="10" rx="3" />
+      <rect x="18" y="38" width="16" height="10" rx="3" />
+      <rect x="86" y="1"  width="18" height="12" rx="3" />
+      <rect x="86" y="37" width="18" height="12" rx="3" />
+    </g>
+    
+    <!-- Definitions for the car body paths to allow split coloring -->
+    <defs>
+      <!-- We define all body paths here without fills so we can color them with use elements -->
+      <g id="body-parts">
+        <rect x="2"  y="20" width="10" height="10" rx="2" />                <!-- nose tip -->
+        <path d="M12 22 L46 18 L46 32 L12 28 Z" />                          <!-- nose -->
+        <path d="M46 14 L84 12 L96 20 L96 30 L84 38 L46 36 Z" />            <!-- chassis -->
+        <rect x="104" y="8" width="8" height="34" rx="2" />                 <!-- rear wing -->
+        <rect x="0" y="6" width="6" height="38" rx="2" />                   <!-- front wing -->
+      </g>
+      
+      <!-- Clipping masks to split the car down the centerline (y = 25) -->
+      <clipPath id="left-side">
+        <!-- Since the car points to the right (x increases) and is rotated -90 degrees,
+             the top half (y < 25) becomes the left side of the upward-pointing car -->
+        <rect x="-10" y="-10" width="140" height="35" />
+      </clipPath>
+      <clipPath id="right-side">
+        <!-- The bottom half (y > 25) becomes the right side of the upward-pointing car -->
+        <rect x="-10" y="25" width="140" height="35" />
+      </clipPath>
+    </defs>
+    
+    <!-- Left side of the car body (Driver A - Neon Cyan / Telemetry A) -->
+    <use href="#body-parts" fill="#00d2ff" clip-path="url(#left-side)" />
+    
+    <!-- Right side of the car body (Driver B - Neon Orange / Telemetry B) -->
+    <use href="#body-parts" fill="#ff9000" clip-path="url(#right-side)" />
+    
+    <!-- Cockpit & halo hint (centered on y=25, overlaps the split) -->
+    <ellipse cx="66" cy="25" rx="9" ry="6" fill="#14181d" stroke="#3a444f" stroke-width="1" />
+  </g>
+</svg>

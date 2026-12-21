@@ -1,0 +1,558 @@
+{
+  "season": 2024,
+  "team": "McLaren",
+  "drivers": [
+    "NOR",
+    "PIA"
+  ],
+  "reference_event": "Italian Grand Prix",
+  "failed_sessions": {},
+  "reference_lap": {
+    "NOR": {
+      "laptime_s": 79.327,
+      "compound": "SOFT"
+    },
+    "PIA": {
+      "laptime_s": 79.436,
+      "compound": "SOFT"
+    },
+    "official_gap_s": 0.109,
+    "delta_final_s": 0.10900000000000887,
+    "delta_reconciliation_error_ms": 8.867906409193438e-12
+  },
+  "dataset_description": {
+    "laps": {
+      "rows": 276,
+      "columns": {
+        "Time": "timedelta64[ns]",
+        "Driver": "object",
+        "DriverNumber": "object",
+        "LapTime": "timedelta64[ns]",
+        "LapNumber": "float64",
+        "Stint": "float64",
+        "PitOutTime": "timedelta64[ns]",
+        "PitInTime": "timedelta64[ns]",
+        "Sector1Time": "timedelta64[ns]",
+        "Sector2Time": "timedelta64[ns]",
+        "Sector3Time": "timedelta64[ns]",
+        "Sector1SessionTime": "timedelta64[ns]",
+        "Sector2SessionTime": "timedelta64[ns]",
+        "Sector3SessionTime": "timedelta64[ns]",
+        "SpeedI1": "float64",
+        "SpeedI2": "float64",
+        "SpeedFL": "float64",
+        "SpeedST": "float64",
+        "IsPersonalBest": "bool",
+        "Compound": "object",
+        "TyreLife": "float64",
+        "FreshTyre": "bool",
+        "Team": "object",
+        "LapStartTime": "timedelta64[ns]",
+        "LapStartDate": "datetime64[ns]",
+        "TrackStatus": "object",
+        "Position": "float64",
+        "Deleted": "bool",
+        "DeletedReason": "object",
+        "FastF1Generated": "bool",
+        "IsAccurate": "bool"
+      }
+    },
+    "telemetry_one_lap": {
+      "rows": 616,
+      "columns": {
+        "Date": "datetime64[ns]",
+        "SessionTime": "timedelta64[ns]",
+        "DriverAhead": "object",
+        "DistanceToDriverAhead": "float64",
+        "Time": "timedelta64[ns]",
+        "RPM": "float64",
+        "Speed": "float64",
+        "nGear": "int64",
+        "Throttle": "float64",
+        "Brake": "bool",
+        "DRS": "int64",
+        "Source": "object",
+        "Distance": "float64",
+        "RelativeDistance": "float64",
+        "Status": "object",
+        "X": "float64",
+        "Y": "float64",
+        "Z": "float64",
+        "t_s": "float64"
+      }
+    },
+    "weather": {
+      "rows": 79,
+      "columns": {
+        "Time": "timedelta64[ns]",
+        "AirTemp": "float64",
+        "Humidity": "float64",
+        "Pressure": "float64",
+        "Rainfall": "bool",
+        "TrackTemp": "float64",
+        "WindDirection": "int64",
+        "WindSpeed": "float64"
+      }
+    },
+    "results": {
+      "rows": 20,
+      "columns": {
+        "DriverNumber": "object",
+        "BroadcastName": "object",
+        "Abbreviation": "object",
+        "DriverId": "object",
+        "TeamName": "object",
+        "TeamColor": "object",
+        "TeamId": "object",
+        "FirstName": "object",
+        "LastName": "object",
+        "FullName": "object",
+        "HeadshotUrl": "object",
+        "CountryCode": "object",
+        "Position": "float64",
+        "ClassifiedPosition": "object",
+        "GridPosition": "float64",
+        "Q1": "timedelta64[ns]",
+        "Q2": "timedelta64[ns]",
+        "Q3": "timedelta64[ns]",
+        "Time": "timedelta64[ns]",
+        "Status": "object",
+        "Points": "float64",
+        "Laps": "float64"
+      }
+    }
+  },
+  "sampling": {
+    "median_ms": 121.99999999999989,
+    "p95_ms": 259.999999999998,
+    "max_ms": 1102.0000000000039,
+    "samples_per_lap": {
+      "NOR": 616,
+      "PIA": 607
+    }
+  },
+  "completeness": {
+    "NOR": {
+      "Speed": 1.0,
+      "Throttle": 1.0,
+      "Brake": 1.0,
+      "nGear": 1.0,
+      "RPM": 1.0,
+      "DRS": 1.0,
+      "X": 1.0,
+      "Y": 1.0
+    },
+    "PIA": {
+      "Speed": 1.0,
+      "Throttle": 1.0,
+      "Brake": 1.0,
+      "nGear": 1.0,
+      "RPM": 1.0,
+      "DRS": 1.0,
+      "X": 1.0,
+      "Y": 1.0
+    }
+  },
+  "sectors": {
+    "boundaries_m": [
+      1893.6816731697388,
+      3705.800536025917
+    ],
+    "gaps_s_b_minus_a": [
+      -0.08499999999999996,
+      0.064,
+      0.13
+    ],
+    "winners": [
+      "PIA",
+      "NOR",
+      "NOR"
+    ]
+  },
+  "corner_speeds": [
+    {
+      "corner": "1",
+      "dist_m": 882,
+      "entry_NOR": 325.6,
+      "entry_PIA": 333.9,
+      "vmin_NOR": 73.0,
+      "vmin_PIA": 81.0,
+      "exit_NOR": 117.3,
+      "exit_PIA": 107.7,
+      "vmin_faster": "PIA"
+    },
+    {
+      "corner": "2",
+      "dist_m": 940,
+      "entry_NOR": 203.1,
+      "entry_PIA": 215.4,
+      "vmin_NOR": 73.0,
+      "vmin_PIA": 75.0,
+      "exit_NOR": 180.4,
+      "exit_PIA": 180.2,
+      "vmin_faster": "PIA"
+    },
+    {
+      "corner": "3",
+      "dist_m": 1452,
+      "entry_NOR": 289.6,
+      "entry_PIA": 288.5,
+      "vmin_NOR": 294.0,
+      "vmin_PIA": 294.0,
+      "exit_NOR": 309.5,
+      "exit_PIA": 308.6,
+      "vmin_faster": "NOR"
+    },
+    {
+      "corner": "4",
+      "dist_m": 2091,
+      "entry_NOR": 318.1,
+      "entry_PIA": 317.6,
+      "vmin_NOR": 113.0,
+      "vmin_PIA": 117.0,
+      "exit_NOR": 169.6,
+      "exit_PIA": 152.3,
+      "vmin_faster": "PIA"
+    },
+    {
+      "corner": "5",
+      "dist_m": 2147,
+      "entry_NOR": 195.0,
+      "entry_PIA": 208.6,
+      "vmin_NOR": 113.0,
+      "vmin_PIA": 117.0,
+      "exit_NOR": 208.5,
+      "exit_PIA": 200.2,
+      "vmin_faster": "PIA"
+    },
+    {
+      "corner": "6",
+      "dist_m": 2510,
+      "entry_NOR": 263.0,
+      "entry_PIA": 259.2,
+      "vmin_NOR": 207.0,
+      "vmin_PIA": 211.0,
+      "exit_NOR": 238.3,
+      "exit_PIA": 237.0,
+      "vmin_faster": "PIA"
+    },
+    {
+      "corner": "7",
+      "dist_m": 2821,
+      "entry_NOR": 267.1,
+      "entry_PIA": 266.3,
+      "vmin_NOR": 190.0,
+      "vmin_PIA": 190.0,
+      "exit_NOR": 223.1,
+      "exit_PIA": 222.0,
+      "vmin_faster": "NOR"
+    },
+    {
+      "corner": "8",
+      "dist_m": 3903,
+      "entry_NOR": 336.0,
+      "entry_PIA": 324.3,
+      "vmin_NOR": 194.0,
+      "vmin_PIA": 191.0,
+      "exit_NOR": 228.2,
+      "exit_PIA": 224.4,
+      "vmin_faster": "NOR"
+    },
+    {
+      "corner": "9",
+      "dist_m": 3994,
+      "entry_NOR": 204.0,
+      "entry_PIA": 206.0,
+      "vmin_NOR": 197.1,
+      "vmin_PIA": 218.5,
+      "exit_NOR": 253.5,
+      "exit_PIA": 252.5,
+      "vmin_faster": "PIA"
+    },
+    {
+      "corner": "10",
+      "dist_m": 4086,
+      "entry_NOR": 223.2,
+      "entry_PIA": 217.8,
+      "vmin_NOR": 238.1,
+      "vmin_PIA": 235.0,
+      "exit_NOR": 273.5,
+      "exit_PIA": 270.5,
+      "vmin_faster": "NOR"
+    },
+    {
+      "corner": "11",
+      "dist_m": 5183,
+      "entry_NOR": 239.2,
+      "entry_PIA": 233.0,
+      "vmin_NOR": 215.0,
+      "vmin_PIA": 215.0,
+      "exit_NOR": 251.0,
+      "exit_PIA": 248.0,
+      "vmin_faster": "NOR"
+    }
+  ],
+  "q_segments_valid_laps": [
+    {
+      "NOR": 1,
+      "PIA": 2
+    },
+    {
+      "NOR": 1,
+      "PIA": 2
+    },
+    {
+      "NOR": 2,
+      "PIA": 2
+    }
+  ],
+  "accounting": {
+    "Bahrain Grand Prix": {
+      "NOR": {
+        "total": 15,
+        "accurate": 4,
+        "deleted": 0,
+        "inout_or_inaccurate": 11,
+        "usable": 4
+      },
+      "PIA": {
+        "total": 18,
+        "accurate": 6,
+        "deleted": 0,
+        "inout_or_inaccurate": 12,
+        "usable": 6
+      }
+    },
+    "Monaco Grand Prix": {
+      "NOR": {
+        "total": 27,
+        "accurate": 13,
+        "deleted": 2,
+        "inout_or_inaccurate": 14,
+        "usable": 11
+      },
+      "PIA": {
+        "total": 24,
+        "accurate": 12,
+        "deleted": 1,
+        "inout_or_inaccurate": 12,
+        "usable": 12
+      }
+    },
+    "Italian Grand Prix": {
+      "NOR": {
+        "total": 12,
+        "accurate": 4,
+        "deleted": 0,
+        "inout_or_inaccurate": 8,
+        "usable": 4
+      },
+      "PIA": {
+        "total": 19,
+        "accurate": 7,
+        "deleted": 1,
+        "inout_or_inaccurate": 12,
+        "usable": 6
+      }
+    },
+    "Singapore Grand Prix": {
+      "NOR": {
+        "total": 16,
+        "accurate": 4,
+        "deleted": 0,
+        "inout_or_inaccurate": 12,
+        "usable": 4
+      },
+      "PIA": {
+        "total": 18,
+        "accurate": 6,
+        "deleted": 0,
+        "inout_or_inaccurate": 12,
+        "usable": 6
+      }
+    },
+    "S\u00e3o Paulo Grand Prix": {
+      "NOR": {
+        "total": 33,
+        "accurate": 17,
+        "deleted": 2,
+        "inout_or_inaccurate": 16,
+        "usable": 15
+      },
+      "PIA": {
+        "total": 28,
+        "accurate": 14,
+        "deleted": 0,
+        "inout_or_inaccurate": 14,
+        "usable": 14
+      }
+    }
+  },
+  "weather": {
+    "Bahrain Grand Prix": {
+      "samples": 77,
+      "expected_samples_1_per_min": 77,
+      "missing_fraction": 0.0,
+      "air_temp_range_C": [
+        17.9,
+        18.2
+      ],
+      "track_temp_range_C": [
+        20.8,
+        22.2
+      ],
+      "any_rainfall": false,
+      "red_flags": 0
+    },
+    "Monaco Grand Prix": {
+      "samples": 76,
+      "expected_samples_1_per_min": 76,
+      "missing_fraction": 0.0,
+      "air_temp_range_C": [
+        20.7,
+        21.6
+      ],
+      "track_temp_range_C": [
+        42.1,
+        49.0
+      ],
+      "any_rainfall": false,
+      "red_flags": 0
+    },
+    "Italian Grand Prix": {
+      "samples": 79,
+      "expected_samples_1_per_min": 79,
+      "missing_fraction": 0.0,
+      "air_temp_range_C": [
+        33.0,
+        33.9
+      ],
+      "track_temp_range_C": [
+        46.2,
+        51.0
+      ],
+      "any_rainfall": false,
+      "red_flags": 0
+    },
+    "Singapore Grand Prix": {
+      "samples": 93,
+      "expected_samples_1_per_min": 93,
+      "missing_fraction": 0.0,
+      "air_temp_range_C": [
+        29.1,
+        29.7
+      ],
+      "track_temp_range_C": [
+        31.0,
+        32.7
+      ],
+      "any_rainfall": false,
+      "red_flags": 1
+    },
+    "S\u00e3o Paulo Grand Prix": {
+      "samples": 107,
+      "expected_samples_1_per_min": 106,
+      "missing_fraction": 0.0,
+      "air_temp_range_C": [
+        19.8,
+        20.8
+      ],
+      "track_temp_range_C": [
+        22.1,
+        24.3
+      ],
+      "any_rainfall": true,
+      "red_flags": 5
+    }
+  },
+  "distance_drift": [
+    {
+      "event": "Bahrain",
+      "measured_m": 5380.088776808034,
+      "official_m": 5412
+    },
+    {
+      "event": "Monaco",
+      "measured_m": 3264.9638196019405,
+      "official_m": 3337
+    },
+    {
+      "event": "Monza",
+      "measured_m": 5754.049409006321,
+      "official_m": 5793
+    },
+    {
+      "event": "Singapore",
+      "measured_m": 4887.329730858695,
+      "official_m": 4940
+    },
+    {
+      "event": "S\u00e3o Paulo",
+      "measured_m": 4239.623055101254,
+      "official_m": 4309
+    }
+  ],
+  "cross_circuit_gaps": [
+    {
+      "event": "Bahrain",
+      "a": 89.614,
+      "b": 89.683,
+      "gap": 0.06900000000000261
+    },
+    {
+      "event": "Monaco",
+      "a": 70.542,
+      "b": 70.424,
+      "gap": -0.117999999999995
+    },
+    {
+      "event": "Monza",
+      "a": 79.327,
+      "b": 79.436,
+      "gap": 0.10900000000000887
+    },
+    {
+      "event": "Singapore",
+      "a": 89.525,
+      "b": 89.64,
+      "gap": 0.11499999999999488
+    },
+    {
+      "event": "S\u00e3o Paulo",
+      "a": 83.405,
+      "b": 84.686,
+      "gap": 1.281000000000006
+    }
+  ],
+  "circuit_stats": {
+    "event": "Italian Grand Prix",
+    "session_date": "2024-08-31 14:00:00",
+    "official_length_m": 5793,
+    "measured_length_m": 5754.049409006321,
+    "corners": 11,
+    "pole": {
+      "driver": "NOR",
+      "time_s": 79.327
+    },
+    "weather": {
+      "samples": 79,
+      "expected_samples_1_per_min": 79,
+      "missing_fraction": 0.0,
+      "air_temp_range_C": [
+        33.0,
+        33.9
+      ],
+      "track_temp_range_C": [
+        46.2,
+        51.0
+      ],
+      "any_rainfall": false,
+      "red_flags": 0
+    },
+    "lap_record_available_from_fastf1": false
+  },
+  "head_to_head_sampled": {
+    "NOR": 4,
+    "PIA": 1
+  }
+}

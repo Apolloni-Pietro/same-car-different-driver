@@ -1,0 +1,7 @@
+# Rebuilt inside the image; never ship them in the build context.
+node_modules
+dist
+
+# Local noise
+.DS_Store
+*.log

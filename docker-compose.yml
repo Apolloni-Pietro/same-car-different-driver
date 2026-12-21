@@ -1,0 +1,12 @@
+# One-command self-contained dashboard:
+#   docker compose up --build   ->   http://localhost:8080
+#
+# All qualifying telemetry (2018-2025) is baked into the image as static JSON,
+# so the container runs offline with no Python, FastF1, or external API calls.
+services:
+  dashboard:
+    build:
+      context: ./web
+    ports:
+      - "8080:80"
+    restart: unless-stopped

@@ -1,0 +1,92 @@
+/* Dark, broadcast-style theme. Team/driver colors are the only saturated
+   hues on screen -- color is reserved for the encoded variable. */
+:root {
+  --bg: #14181d;
+  --panel: #1c2229;
+  --panel-2: #232a33;
+  --border: #2e3844;
+  --text: #e8ecf1;
+  --text-dim: #9aa7b4;
+  --accent: #d0d8e0;
+  font-size: 15px;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 64px 1fr;
+  grid-template-areas: 'sidebar header' 'sidebar main';
+  height: 100%;
+}
+
+.header  { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.main {
+  grid-area: main;
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.panel h3 {
+  margin: 0 0 6px;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+svg { display: block; }
+svg text { fill: var(--text); }
+.tick text { fill: var(--text-dim); font-size: 11px; }
+.tick line, .domain { stroke: var(--border); }
+
+.hint { color: var(--text-dim); font-size: .8rem; }
+
+select {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: .9rem;
+}
+
+.legend { display: flex; gap: 18px; align-items: center; }
+.legend .dot {
+  display: inline-block;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+/* Global fade transition for panels and stats */
+.stat-fade-enter-active,
+.stat-fade-leave-active {
+  transition: opacity .18s ease;
+}
+.stat-fade-enter-from,
+.stat-fade-leave-to {
+  opacity: 0;
+}

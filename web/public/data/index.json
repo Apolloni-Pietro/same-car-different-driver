@@ -1,0 +1,4836 @@
+{
+ "seasons": [
+  {
+   "year": 2018,
+   "teams": [
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#dc0000",
+     "drivers": [
+      {
+       "abbr": "RAI",
+       "name": "Kimi R\u00e4ikk\u00f6nen"
+      },
+      {
+       "abbr": "VET",
+       "name": "Sebastian Vettel"
+      }
+     ]
+    },
+    {
+     "name": "Force India",
+     "slug": "force-india",
+     "color": "#ff87bc",
+     "drivers": [
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      },
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#b6babd",
+     "drivers": [
+      {
+       "abbr": "GRO",
+       "name": "Romain Grosjean"
+      },
+      {
+       "abbr": "MAG",
+       "name": "Kevin Magnussen"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "ALO",
+       "name": "Fernando Alonso"
+      },
+      {
+       "abbr": "VAN",
+       "name": "Stoffel Vandoorne"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#00f5d0",
+     "drivers": [
+      {
+       "abbr": "BOT",
+       "name": "Valtteri Bottas"
+      },
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      }
+     ]
+    },
+    {
+     "name": "Racing Point",
+     "slug": "racing-point",
+     "color": "#ff87bc",
+     "drivers": [
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      },
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#1e41ff",
+     "drivers": [
+      {
+       "abbr": "RIC",
+       "name": "Daniel Ricciardo"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Renault",
+     "slug": "renault",
+     "color": "#fff500",
+     "drivers": [
+      {
+       "abbr": "HUL",
+       "name": "Nico Hulkenberg"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    },
+    {
+     "name": "Sauber",
+     "slug": "sauber",
+     "color": "#900000",
+     "drivers": [
+      {
+       "abbr": "ERI",
+       "name": "Marcus Ericsson"
+      },
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      }
+     ]
+    },
+    {
+     "name": "Toro Rosso",
+     "slug": "toro-rosso",
+     "color": "#2b4562",
+     "drivers": [
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      },
+      {
+       "abbr": "HAR",
+       "name": "Brendon Hartley"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "SIR",
+       "name": "Sergey Sirotkin"
+      },
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Melbourne",
+     "event": "Australian Grand Prix",
+     "slug": "australian-grand-prix",
+     "date": "2018-03-25",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "red-bull-racing",
+      "renault"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2018-04-08",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Shanghai",
+     "event": "Chinese Grand Prix",
+     "slug": "chinese-grand-prix",
+     "date": "2018-04-15",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Baku",
+     "event": "Azerbaijan Grand Prix",
+     "slug": "azerbaijan-grand-prix",
+     "date": "2018-04-29",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2018-05-13",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Monte Carlo",
+     "event": "Monaco Grand Prix",
+     "slug": "monaco-grand-prix",
+     "date": "2018-05-27",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Montr\u00e9al",
+     "event": "Canadian Grand Prix",
+     "slug": "canadian-grand-prix",
+     "date": "2018-06-10",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "renault"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Le Castellet",
+     "event": "French Grand Prix",
+     "slug": "french-grand-prix",
+     "date": "2018-06-24",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "haas-f1-team",
+      "mercedes",
+      "red-bull-racing",
+      "renault",
+      "sauber"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2018-07-01",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2018-07-08",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "force-india",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "renault",
+      "sauber"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "Hockenheim",
+     "event": "German Grand Prix",
+     "slug": "german-grand-prix",
+     "date": "2018-07-22",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "renault",
+      "sauber"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2018-07-29",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mercedes",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2018-08-26",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2018-09-02",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Singapore",
+     "event": "Singapore Grand Prix",
+     "slug": "singapore-grand-prix",
+     "date": "2018-09-16",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Sochi",
+     "event": "Russian Grand Prix",
+     "slug": "russian-grand-prix",
+     "date": "2018-09-30",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Suzuka",
+     "event": "Japanese Grand Prix",
+     "slug": "japanese-grand-prix",
+     "date": "2018-10-07",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 18,
+     "label": "Austin",
+     "event": "United States Grand Prix",
+     "slug": "united-states-grand-prix",
+     "date": "2018-10-21",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 19,
+     "label": "Mexico City",
+     "event": "Mexican Grand Prix",
+     "slug": "mexican-grand-prix",
+     "date": "2018-10-28",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 20,
+     "label": "S\u00e3o Paulo",
+     "event": "Brazilian Grand Prix",
+     "slug": "brazilian-grand-prix",
+     "date": "2018-11-11",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 21,
+     "label": "Yas Marina",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2018-11-25",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "sauber",
+      "toro-rosso",
+      "williams"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "teams": [
+    {
+     "name": "Alfa Romeo Racing",
+     "slug": "alfa-romeo-racing",
+     "color": "#900000",
+     "drivers": [
+      {
+       "abbr": "GIO",
+       "name": "Antonio Giovinazzi"
+      },
+      {
+       "abbr": "RAI",
+       "name": "Kimi R\u00e4ikk\u00f6nen"
+      }
+     ]
+    },
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#da291c",
+     "drivers": [
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      },
+      {
+       "abbr": "VET",
+       "name": "Sebastian Vettel"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#bd9e57",
+     "drivers": [
+      {
+       "abbr": "GRO",
+       "name": "Romain Grosjean"
+      },
+      {
+       "abbr": "MAG",
+       "name": "Kevin Magnussen"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "NOR",
+       "name": "Lando Norris"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#00d2be",
+     "drivers": [
+      {
+       "abbr": "BOT",
+       "name": "Valtteri Bottas"
+      },
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      }
+     ]
+    },
+    {
+     "name": "Racing Point",
+     "slug": "racing-point",
+     "color": "#ff87bc",
+     "drivers": [
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      },
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#1e41ff",
+     "drivers": [
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Renault",
+     "slug": "renault",
+     "color": "#fff500",
+     "drivers": [
+      {
+       "abbr": "HUL",
+       "name": "Nico Hulkenberg"
+      },
+      {
+       "abbr": "RIC",
+       "name": "Daniel Ricciardo"
+      }
+     ]
+    },
+    {
+     "name": "Toro Rosso",
+     "slug": "toro-rosso",
+     "color": "#2b4562",
+     "drivers": [
+      {
+       "abbr": "ALB",
+       "name": "Alexander Albon"
+      },
+      {
+       "abbr": "KVY",
+       "name": "Daniil Kvyat"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "KUB",
+       "name": "Robert Kubica"
+      },
+      {
+       "abbr": "RUS",
+       "name": "George Russell"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Melbourne",
+     "event": "Australian Grand Prix",
+     "slug": "australian-grand-prix",
+     "date": "2019-03-17",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2019-03-31",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Shanghai",
+     "event": "Chinese Grand Prix",
+     "slug": "chinese-grand-prix",
+     "date": "2019-04-14",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Baku",
+     "event": "Azerbaijan Grand Prix",
+     "slug": "azerbaijan-grand-prix",
+     "date": "2019-04-28",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2019-05-12",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Monte Carlo",
+     "event": "Monaco Grand Prix",
+     "slug": "monaco-grand-prix",
+     "date": "2019-05-26",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Montr\u00e9al",
+     "event": "Canadian Grand Prix",
+     "slug": "canadian-grand-prix",
+     "date": "2019-06-09",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Le Castellet",
+     "event": "French Grand Prix",
+     "slug": "french-grand-prix",
+     "date": "2019-06-23",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2019-06-30",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2019-07-14",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "Hockenheim",
+     "event": "German Grand Prix",
+     "slug": "german-grand-prix",
+     "date": "2019-07-28",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2019-08-04",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2019-09-01",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2019-09-08",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Singapore",
+     "event": "Singapore Grand Prix",
+     "slug": "singapore-grand-prix",
+     "date": "2019-09-22",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Sochi",
+     "event": "Russian Grand Prix",
+     "slug": "russian-grand-prix",
+     "date": "2019-09-29",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Suzuka",
+     "event": "Japanese Grand Prix",
+     "slug": "japanese-grand-prix",
+     "date": "2019-10-13",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso"
+     ]
+    },
+    {
+     "round": 18,
+     "label": "Mexico City",
+     "event": "Mexican Grand Prix",
+     "slug": "mexican-grand-prix",
+     "date": "2019-10-27",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 19,
+     "label": "Austin",
+     "event": "United States Grand Prix",
+     "slug": "united-states-grand-prix",
+     "date": "2019-11-03",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 20,
+     "label": "S\u00e3o Paulo",
+     "event": "Brazilian Grand Prix",
+     "slug": "brazilian-grand-prix",
+     "date": "2019-11-17",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    },
+    {
+     "round": 21,
+     "label": "Yas Island",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2019-12-01",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "toro-rosso",
+      "williams"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "teams": [
+    {
+     "name": "Alfa Romeo Racing",
+     "slug": "alfa-romeo-racing",
+     "color": "#900000",
+     "drivers": [
+      {
+       "abbr": "GIO",
+       "name": "Antonio Giovinazzi"
+      },
+      {
+       "abbr": "RAI",
+       "name": "Kimi R\u00e4ikk\u00f6nen"
+      }
+     ]
+    },
+    {
+     "name": "AlphaTauri",
+     "slug": "alphatauri",
+     "color": "#2b4562",
+     "drivers": [
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      },
+      {
+       "abbr": "KVY",
+       "name": "Daniil Kvyat"
+      }
+     ]
+    },
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#dc0000",
+     "drivers": [
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      },
+      {
+       "abbr": "VET",
+       "name": "Sebastian Vettel"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#b6babd",
+     "drivers": [
+      {
+       "abbr": "GRO",
+       "name": "Romain Grosjean"
+      },
+      {
+       "abbr": "MAG",
+       "name": "Kevin Magnussen"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "NOR",
+       "name": "Lando Norris"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#00d2be",
+     "drivers": [
+      {
+       "abbr": "BOT",
+       "name": "Valtteri Bottas"
+      },
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      }
+     ]
+    },
+    {
+     "name": "Racing Point",
+     "slug": "racing-point",
+     "color": "#ff87bc",
+     "drivers": [
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      },
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#1e41ff",
+     "drivers": [
+      {
+       "abbr": "ALB",
+       "name": "Alexander Albon"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Renault",
+     "slug": "renault",
+     "color": "#fff500",
+     "drivers": [
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      },
+      {
+       "abbr": "RIC",
+       "name": "Daniel Ricciardo"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "LAT",
+       "name": "Nicholas Latifi"
+      },
+      {
+       "abbr": "RUS",
+       "name": "George Russell"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2020-07-05",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Spielberg",
+     "event": "Styrian Grand Prix",
+     "slug": "styrian-grand-prix",
+     "date": "2020-07-12",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2020-07-19",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2020-08-02",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Silverstone",
+     "event": "70th Anniversary Grand Prix",
+     "slug": "70th-anniversary-grand-prix",
+     "date": "2020-08-09",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2020-08-16",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2020-08-30",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2020-09-06",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Mugello",
+     "event": "Tuscan Grand Prix",
+     "slug": "tuscan-grand-prix",
+     "date": "2020-09-13",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Sochi",
+     "event": "Russian Grand Prix",
+     "slug": "russian-grand-prix",
+     "date": "2020-09-27",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "N\u00fcrburgring",
+     "event": "Eifel Grand Prix",
+     "slug": "eifel-grand-prix",
+     "date": "2020-10-11",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Portim\u00e3o",
+     "event": "Portuguese Grand Prix",
+     "slug": "portuguese-grand-prix",
+     "date": "2020-10-25",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Imola",
+     "event": "Emilia Romagna Grand Prix",
+     "slug": "emilia-romagna-grand-prix",
+     "date": "2020-11-01",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Istanbul",
+     "event": "Turkish Grand Prix",
+     "slug": "turkish-grand-prix",
+     "date": "2020-11-15",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2020-11-29",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Sakhir",
+     "event": "Sakhir Grand Prix",
+     "slug": "sakhir-grand-prix",
+     "date": "2020-12-06",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Yas Island",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2020-12-13",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-point",
+      "red-bull-racing",
+      "renault",
+      "williams"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "teams": [
+    {
+     "name": "Alfa Romeo Racing",
+     "slug": "alfa-romeo-racing",
+     "color": "#900000",
+     "drivers": [
+      {
+       "abbr": "GIO",
+       "name": "Antonio Giovinazzi"
+      },
+      {
+       "abbr": "RAI",
+       "name": "Kimi R\u00e4ikk\u00f6nen"
+      }
+     ]
+    },
+    {
+     "name": "AlphaTauri",
+     "slug": "alphatauri",
+     "color": "#2b4562",
+     "drivers": [
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      },
+      {
+       "abbr": "TSU",
+       "name": "Yuki Tsunoda"
+      }
+     ]
+    },
+    {
+     "name": "Alpine",
+     "slug": "alpine",
+     "color": "#0755ab",
+     "drivers": [
+      {
+       "abbr": "ALO",
+       "name": "Fernando Alonso"
+      },
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      }
+     ]
+    },
+    {
+     "name": "Aston Martin",
+     "slug": "aston-martin",
+     "color": "#00665e",
+     "drivers": [
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      },
+      {
+       "abbr": "VET",
+       "name": "Sebastian Vettel"
+      }
+     ]
+    },
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#dc0004",
+     "drivers": [
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#b6babd",
+     "drivers": [
+      {
+       "abbr": "MAZ",
+       "name": "Nikita Mazepin"
+      },
+      {
+       "abbr": "MSC",
+       "name": "Mick Schumacher"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "NOR",
+       "name": "Lando Norris"
+      },
+      {
+       "abbr": "RIC",
+       "name": "Daniel Ricciardo"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#00f5d0",
+     "drivers": [
+      {
+       "abbr": "BOT",
+       "name": "Valtteri Bottas"
+      },
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#0600ef",
+     "drivers": [
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "LAT",
+       "name": "Nicholas Latifi"
+      },
+      {
+       "abbr": "RUS",
+       "name": "George Russell"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2021-03-28",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Imola",
+     "event": "Emilia Romagna Grand Prix",
+     "slug": "emilia-romagna-grand-prix",
+     "date": "2021-04-18",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Portim\u00e3o",
+     "event": "Portuguese Grand Prix",
+     "slug": "portuguese-grand-prix",
+     "date": "2021-05-02",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2021-05-09",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Monte Carlo",
+     "event": "Monaco Grand Prix",
+     "slug": "monaco-grand-prix",
+     "date": "2021-05-23",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Baku",
+     "event": "Azerbaijan Grand Prix",
+     "slug": "azerbaijan-grand-prix",
+     "date": "2021-06-06",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alphatauri",
+      "alpine",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Le Castellet",
+     "event": "French Grand Prix",
+     "slug": "french-grand-prix",
+     "date": "2021-06-20",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Spielberg",
+     "event": "Styrian Grand Prix",
+     "slug": "styrian-grand-prix",
+     "date": "2021-06-27",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2021-07-04",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2021-07-18",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2021-08-01",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2021-08-29",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Zandvoort",
+     "event": "Dutch Grand Prix",
+     "slug": "dutch-grand-prix",
+     "date": "2021-09-05",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2021-09-12",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Sochi",
+     "event": "Russian Grand Prix",
+     "slug": "russian-grand-prix",
+     "date": "2021-09-26",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "williams"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Istanbul",
+     "event": "Turkish Grand Prix",
+     "slug": "turkish-grand-prix",
+     "date": "2021-10-10",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Austin",
+     "event": "United States Grand Prix",
+     "slug": "united-states-grand-prix",
+     "date": "2021-10-24",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 18,
+     "label": "Mexico City",
+     "event": "Mexico City Grand Prix",
+     "slug": "mexico-city-grand-prix",
+     "date": "2021-11-07",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 19,
+     "label": "S\u00e3o Paulo",
+     "event": "S\u00e3o Paulo Grand Prix",
+     "slug": "s-o-paulo-grand-prix",
+     "date": "2021-11-14",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 20,
+     "label": "Lusail",
+     "event": "Qatar Grand Prix",
+     "slug": "qatar-grand-prix",
+     "date": "2021-11-21",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 21,
+     "label": "Jeddah",
+     "event": "Saudi Arabian Grand Prix",
+     "slug": "saudi-arabian-grand-prix",
+     "date": "2021-12-05",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 22,
+     "label": "Yas Island",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2021-12-12",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo-racing",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "teams": [
+    {
+     "name": "Alfa Romeo",
+     "slug": "alfa-romeo",
+     "color": "#900000",
+     "drivers": [
+      {
+       "abbr": "BOT",
+       "name": "Valtteri Bottas"
+      },
+      {
+       "abbr": "ZHO",
+       "name": "Guanyu Zhou"
+      }
+     ]
+    },
+    {
+     "name": "AlphaTauri",
+     "slug": "alphatauri",
+     "color": "#2b4562",
+     "drivers": [
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      },
+      {
+       "abbr": "TSU",
+       "name": "Yuki Tsunoda"
+      }
+     ]
+    },
+    {
+     "name": "Alpine",
+     "slug": "alpine",
+     "color": "#fe86bc",
+     "drivers": [
+      {
+       "abbr": "ALO",
+       "name": "Fernando Alonso"
+      },
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      }
+     ]
+    },
+    {
+     "name": "Aston Martin",
+     "slug": "aston-martin",
+     "color": "#00665e",
+     "drivers": [
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      },
+      {
+       "abbr": "VET",
+       "name": "Sebastian Vettel"
+      }
+     ]
+    },
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#da291c",
+     "drivers": [
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#b6babd",
+     "drivers": [
+      {
+       "abbr": "MAG",
+       "name": "Kevin Magnussen"
+      },
+      {
+       "abbr": "MSC",
+       "name": "Mick Schumacher"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "NOR",
+       "name": "Lando Norris"
+      },
+      {
+       "abbr": "RIC",
+       "name": "Daniel Ricciardo"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#00f5d0",
+     "drivers": [
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      },
+      {
+       "abbr": "RUS",
+       "name": "George Russell"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#0600ef",
+     "drivers": [
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "ALB",
+       "name": "Alexander Albon"
+      },
+      {
+       "abbr": "LAT",
+       "name": "Nicholas Latifi"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2022-03-20",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Jeddah",
+     "event": "Saudi Arabian Grand Prix",
+     "slug": "saudi-arabian-grand-prix",
+     "date": "2022-03-27",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Melbourne",
+     "event": "Australian Grand Prix",
+     "slug": "australian-grand-prix",
+     "date": "2022-04-10",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Imola",
+     "event": "Emilia Romagna Grand Prix",
+     "slug": "emilia-romagna-grand-prix",
+     "date": "2022-04-24",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Miami",
+     "event": "Miami Grand Prix",
+     "slug": "miami-grand-prix",
+     "date": "2022-05-08",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "aston-martin",
+      "ferrari",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2022-05-22",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Monaco",
+     "event": "Monaco Grand Prix",
+     "slug": "monaco-grand-prix",
+     "date": "2022-05-29",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Baku",
+     "event": "Azerbaijan Grand Prix",
+     "slug": "azerbaijan-grand-prix",
+     "date": "2022-06-12",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Montr\u00e9al",
+     "event": "Canadian Grand Prix",
+     "slug": "canadian-grand-prix",
+     "date": "2022-06-19",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2022-07-03",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2022-07-10",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Le Castellet",
+     "event": "French Grand Prix",
+     "slug": "french-grand-prix",
+     "date": "2022-07-24",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2022-07-31",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2022-08-28",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Zandvoort",
+     "event": "Dutch Grand Prix",
+     "slug": "dutch-grand-prix",
+     "date": "2022-09-04",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2022-09-11",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Marina Bay",
+     "event": "Singapore Grand Prix",
+     "slug": "singapore-grand-prix",
+     "date": "2022-10-02",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 18,
+     "label": "Suzuka",
+     "event": "Japanese Grand Prix",
+     "slug": "japanese-grand-prix",
+     "date": "2022-10-09",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 19,
+     "label": "Austin",
+     "event": "United States Grand Prix",
+     "slug": "united-states-grand-prix",
+     "date": "2022-10-23",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 20,
+     "label": "Mexico City",
+     "event": "Mexico City Grand Prix",
+     "slug": "mexico-city-grand-prix",
+     "date": "2022-10-30",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "williams"
+     ]
+    },
+    {
+     "round": 21,
+     "label": "S\u00e3o Paulo",
+     "event": "S\u00e3o Paulo Grand Prix",
+     "slug": "s-o-paulo-grand-prix",
+     "date": "2022-11-13",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 22,
+     "label": "Yas Island",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2022-11-20",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "teams": [
+    {
+     "name": "Alfa Romeo",
+     "slug": "alfa-romeo",
+     "color": "#900000",
+     "drivers": [
+      {
+       "abbr": "BOT",
+       "name": "Valtteri Bottas"
+      },
+      {
+       "abbr": "ZHO",
+       "name": "Guanyu Zhou"
+      }
+     ]
+    },
+    {
+     "name": "AlphaTauri",
+     "slug": "alphatauri",
+     "color": "#2b4562",
+     "drivers": [
+      {
+       "abbr": "DEV",
+       "name": "Nyck De Vries"
+      },
+      {
+       "abbr": "TSU",
+       "name": "Yuki Tsunoda"
+      }
+     ]
+    },
+    {
+     "name": "Alpine",
+     "slug": "alpine",
+     "color": "#fe86bc",
+     "drivers": [
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      },
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      }
+     ]
+    },
+    {
+     "name": "Aston Martin",
+     "slug": "aston-martin",
+     "color": "#00665e",
+     "drivers": [
+      {
+       "abbr": "ALO",
+       "name": "Fernando Alonso"
+      },
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      }
+     ]
+    },
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#da291c",
+     "drivers": [
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#b6babd",
+     "drivers": [
+      {
+       "abbr": "HUL",
+       "name": "Nico Hulkenberg"
+      },
+      {
+       "abbr": "MAG",
+       "name": "Kevin Magnussen"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "NOR",
+       "name": "Lando Norris"
+      },
+      {
+       "abbr": "PIA",
+       "name": "Oscar Piastri"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#00f5d0",
+     "drivers": [
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      },
+      {
+       "abbr": "RUS",
+       "name": "George Russell"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#0600ef",
+     "drivers": [
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "ALB",
+       "name": "Alexander Albon"
+      },
+      {
+       "abbr": "SAR",
+       "name": "Logan Sargeant"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2023-03-05",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Jeddah",
+     "event": "Saudi Arabian Grand Prix",
+     "slug": "saudi-arabian-grand-prix",
+     "date": "2023-03-19",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Melbourne",
+     "event": "Australian Grand Prix",
+     "slug": "australian-grand-prix",
+     "date": "2023-04-02",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "williams"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Baku",
+     "event": "Azerbaijan Grand Prix",
+     "slug": "azerbaijan-grand-prix",
+     "date": "2023-04-30",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Miami",
+     "event": "Miami Grand Prix",
+     "slug": "miami-grand-prix",
+     "date": "2023-05-07",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Monaco",
+     "event": "Monaco Grand Prix",
+     "slug": "monaco-grand-prix",
+     "date": "2023-05-28",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2023-06-04",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Montr\u00e9al",
+     "event": "Canadian Grand Prix",
+     "slug": "canadian-grand-prix",
+     "date": "2023-06-18",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2023-07-02",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2023-07-09",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2023-07-23",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2023-07-30",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Zandvoort",
+     "event": "Dutch Grand Prix",
+     "slug": "dutch-grand-prix",
+     "date": "2023-08-27",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2023-09-03",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Marina Bay",
+     "event": "Singapore Grand Prix",
+     "slug": "singapore-grand-prix",
+     "date": "2023-09-17",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Suzuka",
+     "event": "Japanese Grand Prix",
+     "slug": "japanese-grand-prix",
+     "date": "2023-09-24",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Lusail",
+     "event": "Qatar Grand Prix",
+     "slug": "qatar-grand-prix",
+     "date": "2023-10-08",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 18,
+     "label": "Austin",
+     "event": "United States Grand Prix",
+     "slug": "united-states-grand-prix",
+     "date": "2023-10-22",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 19,
+     "label": "Mexico City",
+     "event": "Mexico City Grand Prix",
+     "slug": "mexico-city-grand-prix",
+     "date": "2023-10-29",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 20,
+     "label": "S\u00e3o Paulo",
+     "event": "S\u00e3o Paulo Grand Prix",
+     "slug": "s-o-paulo-grand-prix",
+     "date": "2023-11-05",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 21,
+     "label": "Las Vegas",
+     "event": "Las Vegas Grand Prix",
+     "slug": "las-vegas-grand-prix",
+     "date": "2023-11-18",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 22,
+     "label": "Yas Island",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2023-11-26",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alfa-romeo",
+      "alphatauri",
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "teams": [
+    {
+     "name": "Alpine",
+     "slug": "alpine",
+     "color": "#ff87bc",
+     "drivers": [
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      },
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      }
+     ]
+    },
+    {
+     "name": "Aston Martin",
+     "slug": "aston-martin",
+     "color": "#00665f",
+     "drivers": [
+      {
+       "abbr": "ALO",
+       "name": "Fernando Alonso"
+      },
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      }
+     ]
+    },
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#e8002d",
+     "drivers": [
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#b6babd",
+     "drivers": [
+      {
+       "abbr": "HUL",
+       "name": "Nico Hulkenberg"
+      },
+      {
+       "abbr": "MAG",
+       "name": "Kevin Magnussen"
+      }
+     ]
+    },
+    {
+     "name": "Kick Sauber",
+     "slug": "kick-sauber",
+     "color": "#00e700",
+     "drivers": [
+      {
+       "abbr": "BOT",
+       "name": "Valtteri Bottas"
+      },
+      {
+       "abbr": "ZHO",
+       "name": "Guanyu Zhou"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "NOR",
+       "name": "Lando Norris"
+      },
+      {
+       "abbr": "PIA",
+       "name": "Oscar Piastri"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#27f4d2",
+     "drivers": [
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      },
+      {
+       "abbr": "RUS",
+       "name": "George Russell"
+      }
+     ]
+    },
+    {
+     "name": "RB",
+     "slug": "rb",
+     "color": "#364aa9",
+     "drivers": [
+      {
+       "abbr": "RIC",
+       "name": "Daniel Ricciardo"
+      },
+      {
+       "abbr": "TSU",
+       "name": "Yuki Tsunoda"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#0600ef",
+     "drivers": [
+      {
+       "abbr": "PER",
+       "name": "Sergio Perez"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "ALB",
+       "name": "Alexander Albon"
+      },
+      {
+       "abbr": "SAR",
+       "name": "Logan Sargeant"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2024-03-02",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Jeddah",
+     "event": "Saudi Arabian Grand Prix",
+     "slug": "saudi-arabian-grand-prix",
+     "date": "2024-03-09",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Melbourne",
+     "event": "Australian Grand Prix",
+     "slug": "australian-grand-prix",
+     "date": "2024-03-24",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Suzuka",
+     "event": "Japanese Grand Prix",
+     "slug": "japanese-grand-prix",
+     "date": "2024-04-07",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Shanghai",
+     "event": "Chinese Grand Prix",
+     "slug": "chinese-grand-prix",
+     "date": "2024-04-21",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Miami",
+     "event": "Miami Grand Prix",
+     "slug": "miami-grand-prix",
+     "date": "2024-05-05",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Imola",
+     "event": "Emilia Romagna Grand Prix",
+     "slug": "emilia-romagna-grand-prix",
+     "date": "2024-05-19",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Monaco",
+     "event": "Monaco Grand Prix",
+     "slug": "monaco-grand-prix",
+     "date": "2024-05-26",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Montr\u00e9al",
+     "event": "Canadian Grand Prix",
+     "slug": "canadian-grand-prix",
+     "date": "2024-06-09",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2024-06-23",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2024-06-30",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2024-07-07",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2024-07-21",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2024-07-28",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Zandvoort",
+     "event": "Dutch Grand Prix",
+     "slug": "dutch-grand-prix",
+     "date": "2024-08-25",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2024-09-01",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Baku",
+     "event": "Azerbaijan Grand Prix",
+     "slug": "azerbaijan-grand-prix",
+     "date": "2024-09-15",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 18,
+     "label": "Marina Bay",
+     "event": "Singapore Grand Prix",
+     "slug": "singapore-grand-prix",
+     "date": "2024-09-22",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 19,
+     "label": "Austin",
+     "event": "United States Grand Prix",
+     "slug": "united-states-grand-prix",
+     "date": "2024-10-20",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 20,
+     "label": "Mexico City",
+     "event": "Mexico City Grand Prix",
+     "slug": "mexico-city-grand-prix",
+     "date": "2024-10-27",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 21,
+     "label": "S\u00e3o Paulo",
+     "event": "S\u00e3o Paulo Grand Prix",
+     "slug": "s-o-paulo-grand-prix",
+     "date": "2024-11-03",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 22,
+     "label": "Las Vegas",
+     "event": "Las Vegas Grand Prix",
+     "slug": "las-vegas-grand-prix",
+     "date": "2024-11-23",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 23,
+     "label": "Lusail",
+     "event": "Qatar Grand Prix",
+     "slug": "qatar-grand-prix",
+     "date": "2024-12-01",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 24,
+     "label": "Yas Island",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2024-12-08",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "rb",
+      "red-bull-racing",
+      "williams"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "teams": [
+    {
+     "name": "Alpine",
+     "slug": "alpine",
+     "color": "#ff87bc",
+     "drivers": [
+      {
+       "abbr": "COL",
+       "name": "Franco Colapinto"
+      },
+      {
+       "abbr": "GAS",
+       "name": "Pierre Gasly"
+      }
+     ]
+    },
+    {
+     "name": "Aston Martin",
+     "slug": "aston-martin",
+     "color": "#00665f",
+     "drivers": [
+      {
+       "abbr": "ALO",
+       "name": "Fernando Alonso"
+      },
+      {
+       "abbr": "STR",
+       "name": "Lance Stroll"
+      }
+     ]
+    },
+    {
+     "name": "Ferrari",
+     "slug": "ferrari",
+     "color": "#e80020",
+     "drivers": [
+      {
+       "abbr": "HAM",
+       "name": "Lewis Hamilton"
+      },
+      {
+       "abbr": "LEC",
+       "name": "Charles Leclerc"
+      }
+     ]
+    },
+    {
+     "name": "Haas F1 Team",
+     "slug": "haas-f1-team",
+     "color": "#b6babd",
+     "drivers": [
+      {
+       "abbr": "BEA",
+       "name": "Oliver Bearman"
+      },
+      {
+       "abbr": "OCO",
+       "name": "Esteban Ocon"
+      }
+     ]
+    },
+    {
+     "name": "Kick Sauber",
+     "slug": "kick-sauber",
+     "color": "#00e700",
+     "drivers": [
+      {
+       "abbr": "BOR",
+       "name": "Gabriel Bortoleto"
+      },
+      {
+       "abbr": "HUL",
+       "name": "Nico Hulkenberg"
+      }
+     ]
+    },
+    {
+     "name": "McLaren",
+     "slug": "mclaren",
+     "color": "#ff8000",
+     "drivers": [
+      {
+       "abbr": "NOR",
+       "name": "Lando Norris"
+      },
+      {
+       "abbr": "PIA",
+       "name": "Oscar Piastri"
+      }
+     ]
+    },
+    {
+     "name": "Mercedes",
+     "slug": "mercedes",
+     "color": "#27f4d2",
+     "drivers": [
+      {
+       "abbr": "ANT",
+       "name": "Kimi Antonelli"
+      },
+      {
+       "abbr": "RUS",
+       "name": "George Russell"
+      }
+     ]
+    },
+    {
+     "name": "Racing Bulls",
+     "slug": "racing-bulls",
+     "color": "#fcd700",
+     "drivers": [
+      {
+       "abbr": "HAD",
+       "name": "Isack Hadjar"
+      },
+      {
+       "abbr": "LAW",
+       "name": "Liam Lawson"
+      }
+     ]
+    },
+    {
+     "name": "Red Bull Racing",
+     "slug": "red-bull-racing",
+     "color": "#0600ef",
+     "drivers": [
+      {
+       "abbr": "TSU",
+       "name": "Yuki Tsunoda"
+      },
+      {
+       "abbr": "VER",
+       "name": "Max Verstappen"
+      }
+     ]
+    },
+    {
+     "name": "Williams",
+     "slug": "williams",
+     "color": "#00a0dd",
+     "drivers": [
+      {
+       "abbr": "ALB",
+       "name": "Alexander Albon"
+      },
+      {
+       "abbr": "SAI",
+       "name": "Carlos Sainz"
+      }
+     ]
+    }
+   ],
+   "rounds": [
+    {
+     "round": 1,
+     "label": "Melbourne",
+     "event": "Australian Grand Prix",
+     "slug": "australian-grand-prix",
+     "date": "2025-03-16",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 2,
+     "label": "Shanghai",
+     "event": "Chinese Grand Prix",
+     "slug": "chinese-grand-prix",
+     "date": "2025-03-23",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 3,
+     "label": "Suzuka",
+     "event": "Japanese Grand Prix",
+     "slug": "japanese-grand-prix",
+     "date": "2025-04-06",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 4,
+     "label": "Sakhir",
+     "event": "Bahrain Grand Prix",
+     "slug": "bahrain-grand-prix",
+     "date": "2025-04-13",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 5,
+     "label": "Jeddah",
+     "event": "Saudi Arabian Grand Prix",
+     "slug": "saudi-arabian-grand-prix",
+     "date": "2025-04-20",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 6,
+     "label": "Miami Gardens",
+     "event": "Miami Grand Prix",
+     "slug": "miami-grand-prix",
+     "date": "2025-05-04",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 7,
+     "label": "Imola",
+     "event": "Emilia Romagna Grand Prix",
+     "slug": "emilia-romagna-grand-prix",
+     "date": "2025-05-18",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "williams"
+     ]
+    },
+    {
+     "round": 8,
+     "label": "Monaco",
+     "event": "Monaco Grand Prix",
+     "slug": "monaco-grand-prix",
+     "date": "2025-05-25",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 9,
+     "label": "Barcelona",
+     "event": "Spanish Grand Prix",
+     "slug": "spanish-grand-prix",
+     "date": "2025-06-01",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 10,
+     "label": "Montr\u00e9al",
+     "event": "Canadian Grand Prix",
+     "slug": "canadian-grand-prix",
+     "date": "2025-06-15",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 11,
+     "label": "Spielberg",
+     "event": "Austrian Grand Prix",
+     "slug": "austrian-grand-prix",
+     "date": "2025-06-29",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 12,
+     "label": "Silverstone",
+     "event": "British Grand Prix",
+     "slug": "british-grand-prix",
+     "date": "2025-07-06",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 13,
+     "label": "Spa-Francorchamps",
+     "event": "Belgian Grand Prix",
+     "slug": "belgian-grand-prix",
+     "date": "2025-07-27",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 14,
+     "label": "Budapest",
+     "event": "Hungarian Grand Prix",
+     "slug": "hungarian-grand-prix",
+     "date": "2025-08-03",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 15,
+     "label": "Zandvoort",
+     "event": "Dutch Grand Prix",
+     "slug": "dutch-grand-prix",
+     "date": "2025-08-31",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 16,
+     "label": "Monza",
+     "event": "Italian Grand Prix",
+     "slug": "italian-grand-prix",
+     "date": "2025-09-07",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 17,
+     "label": "Baku",
+     "event": "Azerbaijan Grand Prix",
+     "slug": "azerbaijan-grand-prix",
+     "date": "2025-09-21",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 18,
+     "label": "Marina Bay",
+     "event": "Singapore Grand Prix",
+     "slug": "singapore-grand-prix",
+     "date": "2025-10-05",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 19,
+     "label": "Austin",
+     "event": "United States Grand Prix",
+     "slug": "united-states-grand-prix",
+     "date": "2025-10-19",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 20,
+     "label": "Mexico City",
+     "event": "Mexico City Grand Prix",
+     "slug": "mexico-city-grand-prix",
+     "date": "2025-10-26",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 21,
+     "label": "S\u00e3o Paulo",
+     "event": "S\u00e3o Paulo Grand Prix",
+     "slug": "s-o-paulo-grand-prix",
+     "date": "2025-11-09",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 22,
+     "label": "Las Vegas",
+     "event": "Las Vegas Grand Prix",
+     "slug": "las-vegas-grand-prix",
+     "date": "2025-11-22",
+     "wet": true,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 23,
+     "label": "Lusail",
+     "event": "Qatar Grand Prix",
+     "slug": "qatar-grand-prix",
+     "date": "2025-11-30",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    },
+    {
+     "round": 24,
+     "label": "Yas Island",
+     "event": "Abu Dhabi Grand Prix",
+     "slug": "abu-dhabi-grand-prix",
+     "date": "2025-12-07",
+     "wet": false,
+     "hasTelemetry": true,
+     "detailTeams": [
+      "alpine",
+      "aston-martin",
+      "ferrari",
+      "haas-f1-team",
+      "kick-sauber",
+      "mclaren",
+      "mercedes",
+      "racing-bulls",
+      "red-bull-racing",
+      "williams"
+     ]
+    }
+   ]
+  }
+ ]
+}
